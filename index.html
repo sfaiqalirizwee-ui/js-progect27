@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+
+
+    <script>
+
+// function calculateRectangleAreaByVariable(width, height) {
+//     const area = width * height;
+//     return area;
+// }
+
+// const rectWidth = +prompt("type rectangular width") ;
+// const rectHeight = +prompt("type rectangular height");
+
+// const area2 = calculateRectangleAreaByVariable(rectWidth, rectHeight); 
+
+// console.log(`Rectangle 2 Area (by variable): ${area2}`);
+
+
+// function checkPalindrome(string) {
+
+//     const len = string.length;
+
+//     for (let i = 0; i < len / 2; i++) {
+
+//         if (string[i] !== string[len - 1 - i]) {
+//             return 'It is not a palindrome';
+//         }
+//     }
+//     return 'It is a palindrome';
+// }
+
+// const string = prompt('Enter a string: ');
+
+// const value = checkPalindrome(string);
+
+// console.log(value);
+
+function capitalizeWords() {
+
+  let str = prompt("Enter a sentence:");
+
+  let words = str.split(" ");
+
+
+  for (let i = 0; i < words.length; i++) {
+    words[i] = words[i].charAt(0).toUpperCase() + words[i].slice(1);
+  }
+
+  // Join the words back into a single string
+  let result = words.join(" ");
+
+  // Display the result
+  alert("Converted string: " + result);
+  console.log(result);
+}
+
+// Call the function
+capitalizeWords();
+
+
+    </script>
+</body>
+</html>
